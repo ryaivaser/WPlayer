@@ -41,4 +41,4 @@ LibVLC и LibVLCSharp (LGPL-2.1), Avalonia (MIT), NAudio (MIT), шрифт Jost 
 
 **English.** A video and music player for Windows that plays sound on several headphones at once. Download `WPlayerSetup.exe` from [Releases](https://github.com/ryaivaser/WPlayer/releases/latest). Windows 10 or 11, 64-bit. Works offline.
 
-© Frangelly
+© ryaivaser
